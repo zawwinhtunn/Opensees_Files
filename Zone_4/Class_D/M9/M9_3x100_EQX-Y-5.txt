@@ -1,0 +1,127 @@
+
+        2, 3, 1, 1, 1, , 1, NO, NO, INIT, NO
+        0, NO, 1, YES, YES, 10, 10, YES, 0.001, NO, , NO, , YES, 0, 1e-08, NO, 5
+   NAME=THX_001, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_002, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_003, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_004, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_005, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_006, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_007, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_008, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_009, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_010, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+   NAME=THX_011, 
+        2, 2, 1, 1, 40, 0.01, 5, NO, NO, ORDER, NO
+        2, 2, 2, YES, 2.13503, 0.05, YES, 1.47276, 0.05, 1, , , YES, YES, 0.001, 20, YES, 0.005, NO, , NO, , NO, 0, 1e-06, NO, 5
+
+*GROUND-ACC    ; Ground Acceleration
+; THIS, FUNCX, SCALEX, ATIMEX, FUNCY, SCALEY, ATIMEY, FUNCZ, SCALEZ, ATIMEZ, ANGLE
+   THX_001, 1, 1, 0, , 1, 0, , 1, 0, 0
+   THX_002, 2, 1, 0, , 1, 0, , 1, 0, 0
+   THX_003, 3, 1, 0, , 1, 0, , 1, 0, 0
+   THX_004, 4, 1, 0, , 1, 0, , 1, 0, 0
+   THX_005, 5, 1, 0, , 1, 0, , 1, 0, 0
+   THX_006, 6, 1, 0, , 1, 0, , 1, 0, 0
+   THX_007, 7, 1, 0, , 1, 0, , 1, 0, 0
+   THX_008, 8, 1, 0, , 1, 0, , 1, 0, 0
+   THX_009, 9, 1, 0, , 1, 0, , 1, 0, 0
+   THX_010, 10, 1, 0, , 1, 0, , 1, 0, 0
+   THX_011, 11, 1, 0, , 1, 0, , 1, 0, 0
+
+*TIME-HISTORY-GLOBAL  ; Time History Global Control
+; Energy Result, Viscous/Oil damper, Viscoelastic damper, Steel damper, Hysteretic Isolator, Isolator, MSS Status 
+  YES, YES, YES, YES, YES, YES, YES
+  1, 0, YES, 1, 0,  1, YES, 10, 10, YES,  NO, NO, 0.001, 0.001, 0.001, 0, NO, 5
+   SW, 1, SDL, 1
+   1, 1
+
+*LOADCOMB    ; Combinations
+; NAME=NAME, KIND, ACTIVE, bES, iTYPE, DESC, iSERV-TYPE, nLCOMTYPE, nSEISTYPE   ; line 1
+;      ANAL1, LCNAME1, FACT1, ...                                               ; from line 2
+   NAME=cLCB1, CONC, STRENGTH, 0, 0, Strength-I:1.25DC+1.5DW, 0, 0, 0
+        ST, SW, 1.25, ST, SDL, 1.5
+   NAME=cLCB2, CONC, STRENGTH, 0, 0, Strength-IV:1.5DC+1.5DW, 0, 0, 0
+        ST, SW, 1.5, ST, SDL, 1.5
+   NAME=cLCB3, CONC, SERVICE, 0, 0, Service-II:1.0DC+1.0DW, 2, 0, 0
+        ST, SW, 1, ST, SDL, 1
+   NAME=cLCB4, CONC, SERVICE, 0, 0, Fatigue-I:1.75L, 0, 0, 0
+        ST, LL_RUS, 1.75, ST, LL_USA, 1.75, ST, LL_CHN, 1.75, ST, LL_JPN, 1.75
+        ST, LL_EUR, 1.75
+   NAME=cLCB5, CONC, SERVICE, 0, 0, Fatigue-II:0.8L, 0, 0, 0
+        ST, LL_RUS, 0.8, ST, LL_USA, 0.8, ST, LL_CHN, 0.8, ST, LL_JPN, 0.8
+        ST, LL_EUR, 0.8
+
+*LC-COLOR    ; Diagram Color for Load Case
+; ANAL, LCNAME, iR1(ALL), iG1(ALL), iB1(ALL), iR2(MIN), iG2(MIN), iB2(MIN), iR3(MAX), iG2(MAX), iB2(MAX)
+ ST, SW, 255, 160, 255, 78, 0, 255, 255, 87, 128
+ ST, SDL, 0, 128, 128, 255, 0, 128, 192, 128, 0
+ ST, LL_RUS, 0, 128, 128, 0, 192, 192, 0, 128, 57
+ ST, LL_USA, 192, 72, 0, 192, 192, 0, 255, 0, 128
+ ST, LL_CHN, 163, 160, 255, 255, 255, 87, 255, 128, 0
+ ST, LL_JPN, 160, 192, 255, 93, 255, 87, 0, 128, 57
+ ST, LL_EUR, 0, 128, 128, 255, 87, 128, 160, 255, 255
+ CBC, cLCB1, 148, 87, 255, 255, 160, 255, 0, 192, 128
+ CBC, cLCB2, 163, 160, 255, 255, 255, 255, 160, 192, 255
+ CBC, cLCB3, 210, 210, 210, 146, 0, 255, 0, 128, 192
+ CBC, cLCB4, 163, 160, 255, 146, 0, 255, 0, 128, 192
+ CBC, cLCB5, 163, 160, 255, 163, 160, 255, 255, 0, 128
+ ST, DL_Nonlinear, 255, 255, 87, 0, 192, 128, 212, 160, 255
+ TH, THX_001, 0, 192, 192, 0, 192, 128, 0, 128, 255
+ TH, THX_002, 212, 160, 255, 163, 255, 160, 0, 128, 128
+ TH, THX_003, 0, 128, 57, 160, 255, 255, 0, 128, 57
+ TH, THX_004, 146, 0, 255, 163, 255, 160, 163, 255, 160
+ TH, THX_005, 160, 255, 255, 128, 192, 0, 212, 160, 255
+ TH, THX_006, 255, 255, 87, 0, 128, 255, 78, 0, 255
+ TH, THX_007, 0, 128, 255, 255, 255, 87, 85, 192, 0
+ TH, THX_008, 160, 255, 255, 255, 0, 128, 192, 0, 192
+ TH, THX_009, 146, 0, 255, 0, 128, 128, 255, 255, 87
+ TH, THX_010, 255, 128, 0, 163, 160, 255, 146, 0, 255
+ TH, THX_011, 163, 255, 160, 148, 87, 255, 210, 210, 210
+ TH, Initial Load, 85, 0, 192, 255, 192, 160, 255, 87, 128
+
+*EIGEN-CTRL    ; Eigenvalue Analysis Control
+; TYPE, iFREQ, iITER, iDIM, TOL, bMINMAX, FRMIN, FRMAX, bSTRUM   ; TYPE=EIGEN
+; TYPE, bINCNL, iGNUM                                            ; TYPE=RITZ(line 1)
+;       KIND1, CASE1/GROUND1, iNOG1, ...                         ; TYPE=RITZ(from line2)
+   RITZ, YES, 1
+   CASE, SDL, 1, GROUND, ACCX, 8, GROUND, ACCY, 8
+
+*DGN-MATL    ; Modify Steel(Concrete) Material
+; iMAT, TYPE, MNAME, [DATA1]                                    ; STEEL
+; iMAT, TYPE, MNAME, [DATA2], [R-DATA], FCI, bSERV, SHORT, LONG ; CONC
+; iMAT, TYPE, MNAME, [DATA3], [DATA2], [R-DATA]                 ; SRC
+; iMAT, TYPE, MNAME, [DATA5]                                    ; STEEL(None) & KSCE-ASD05
+; [DATA1] : 1, DB, CODE, NAME or 2, ELAST, POISN, FU, FY1, FY2, FY3, FY4
+;           FY5, FY6, AFT, AFT2, AFT3, FY, AFV, AFV2, AFV3
+; [DATA2] : 1, DB, CODE, NAME or 2, FC, CHK, LAMBDA, bFCI, FCI
+; [DATA3] : 1, DB, CODE, NAME or 2, ELAST, FU, FY1, FY2, FY3, FY4
+;              FY5, FY6, AFT, AFT2, AFT3, FY, AFV, AFV2, AFV3
+; [DATA4] : 1, DB, CODE, NAME or 2, FC
+; [DATA5] : 3, ELAST, POISN, AL1, AL2, AL3, AL4, AL5, AL6, AL7, AL8, AL9, AL10
+;              MIN1, MIN2, MIN3
+; [R-DATA]: RBCODE, RBMAIN, RBSUB, FY(R), FYS
+    1, CONC , Mat 1 (Deck)      , 1, EN(RC)     ,            ,C40/50        , NO, 1, NO, 0, , , , 0, 0, 28000, NO, 0, 0,            ,            ,              , 0, NO, 1, , , , 0, 0, 0
+    2, CONC , Mat 2 (Pier)      , 1, EN(RC)     ,            ,C35/45        , NO, 1, NO, 0, , , , 0, 0, 24500, NO, 0, 0,            ,            ,              , 0, NO, 1, , , , 0, 0, 0
+
+*ENDDATA
