@@ -11,13 +11,19 @@ SOIL_CURVES = {
 }
 
 def build_soil_springs(soil_class="Class_D"):
-    """Defines MultiLinear uniaxialMaterials for Pile-Soil Interaction."""
+    """Defines ElasticMultiLinear uniaxialMaterials matching MIDAS MLEL."""
     curves = SOIL_CURVES[soil_class]
     
-    def flatten(pts):
-        return [val for pt in pts for val in pt]
+    def get_xy(pts):
+        strains = [pt[0] for pt in pts]
+        stresses = [pt[1] for pt in pts]
+        return strains, stresses
     
-    ops.uniaxialMaterial('MultiLinear', 2001, *flatten(curves["Body_Lat"]))
-    ops.uniaxialMaterial('MultiLinear', 2002, *flatten(curves["Body_Vert"]))
-    ops.uniaxialMaterial('MultiLinear', 2003, *flatten(curves["Tip_Vert"]))
+    s_lat, f_lat = get_xy(curves["Body_Lat"])
+    s_bv, f_bv = get_xy(curves["Body_Vert"])
+    s_tv, f_tv = get_xy(curves["Tip_Vert"])
+    
+    ops.uniaxialMaterial('ElasticMultiLinear', 2001, '-strain', *s_lat, '-stress', *f_lat)
+    ops.uniaxialMaterial('ElasticMultiLinear', 2002, '-strain', *s_bv, '-stress', *f_bv)
+    ops.uniaxialMaterial('ElasticMultiLinear', 2003, '-strain', *s_tv, '-stress', *f_tv)
     return 2001, 2002, 2003

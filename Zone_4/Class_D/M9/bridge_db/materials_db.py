@@ -16,11 +16,7 @@ def get_elastic_material(mat_id):
 
 def build_fiber_materials():
     """Creates uniaxial nonlinear materials using exact MIDAS *FIBER-MATL values."""
-    # Tag 101: Conc confined (Exact MIDAS Mander values: f'cc = 37500 kPa, eps_cc = 0.0054, eps_cu = 0.016)
-    ops.uniaxialMaterial('Concrete01', 101, -37500.0, -0.0054, -28000.0, -0.016)
-    
-    # Tag 102: Conc_Unconfined (Exact MIDAS values: f'c = 28000 kPa, eps_c0 = 0.0020, eps_cu = 0.004)
-    ops.uniaxialMaterial('Concrete01', 102, -28000.0, -0.0020, -5600.0, -0.004)
-    
-    # Tag 103: Steel_A500C (Exact MIDAS values: fy = 500000 kPa, Es = 2.0e8 kPa, b = 0.015)
+    # Concrete04: matTag, fc, ec, ecu, Ec, fct, et
+    ops.uniaxialMaterial('Concrete04', 101, -37500.0, -0.0054, -0.016, 2.95804e7, 0.0, 0.0)
+    ops.uniaxialMaterial('Concrete04', 102, -28000.0, -0.0020, -0.004, 2.64575e7, 0.0, 0.0)
     ops.uniaxialMaterial('Steel02', 103, 500000.0, 2.0e8, 0.015, 18.0, 0.925, 0.15)

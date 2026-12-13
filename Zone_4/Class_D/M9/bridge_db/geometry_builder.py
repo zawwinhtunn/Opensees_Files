@@ -96,9 +96,9 @@ def build_bridge_from_mct(mct_path, model_name="M9", soil_class="Class_D"):
             for sn in expand_midas_list(parts[2]):
                 ops.rigidLink('beam', m_node, sn)
 
-    # 5. Geometric Transformations (P-Delta)
-    ops.geomTransf('PDelta', 1, 0.0, 0.0, 1.0)  # Horizontal Deck & Cap-beam
-    ops.geomTransf('PDelta', 2, 1.0, 0.0, 0.0)  # Vertical Pier & Piles
+    # 5. Geometric Transformations (Midas Civil NTHA Default: Linear)
+    ops.geomTransf('Linear', 1, 0.0, 0.0, 1.0)  # Horizontal Deck & Cap-beam
+    ops.geomTransf('Linear', 2, 1.0, 0.0, 0.0)  # Vertical Pier & Piles
 
     # 6. SDL Load on Deck (*USE-STLD:SDL)
     sdl_ele_load = {}
@@ -139,8 +139,13 @@ def build_bridge_from_mct(mct_path, model_name="M9", soil_class="Class_D"):
                 gravity_loads[n1] -= 0.5 * w_total * L
                 gravity_loads[n2] -= 0.5 * w_total * L
 
-                if sec_id == 3:
-                    ops.beamIntegration('Lobatto', eid, pier_sec_tag, 5)
+                # Midas *IHINGE-ASSIGN (Hinge_M9: DIST, AUTO) အတိုင်း တိုင်ထိပ်နှင့် တိုင်ခြေ Plastic Hinge Length (Lp) ပေးရန်
+                Lp = 0.70  # Plastic hinge length (~0.25 * D = 0.70 m)
+                if eid in (50, 51, 62, 63):
+                    ops.beamIntegration('HingeRadau', eid, pier_sec_tag, Lp, pier_sec_tag, 0.001, pier_sec_tag)
+                    ops.element('forceBeamColumn', eid, n1, n2, transf, eid)
+                elif eid in (72, 81, 90, 99):
+                    ops.beamIntegration('HingeRadau', eid, pier_sec_tag, 0.001, pier_sec_tag, Lp, pier_sec_tag)
                     ops.element('forceBeamColumn', eid, n1, n2, transf, eid)
                 else:
                     ops.element('elasticBeamColumn', eid, n1, n2, A, E, G, J, Iy, Iz, transf)
